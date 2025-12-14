@@ -1,0 +1,84 @@
+{
+  "chat_id": 78128,
+  "total_turns": 13,
+  "total_vectors": 35,
+  "analysis": [
+    {
+      "turn": 1,
+      "message_length": 145,
+      "estimated_tokens": 36,
+      "best_matching_vector": {
+        "id": 35674,
+        "similarity": 0.297,
+        "source": "https://www.drmalpani.com/",
+        "text_excerpt": "What is address of Dr Malpani clinic?\nAddress: Malpani Infertility Clinic. 505, Jamuna Sagar, near Colaba Bus Depot, Shahid Bhagat Singh Road, Colaba, Mumbai 400 005..."
+      }
+    },
+    {
+      "turn": 6,
+      "message_length": 598,
+      "estimated_tokens": 149,
+      "best_matching_vector": {
+        "id": 31256,
+        "similarity": 0.278,
+        "source": null,
+        "text_excerpt": "How can I book a Zoom consultation with Dr Malpani\nA Zoom consultation lasts for 30 min and costs Rs 3000.\nYou can book this online. Read more at https://www.drmalpani.com/amp/contact-us..."
+      }
+    },
+    {
+      "turn": 8,
+      "message_length": 577,
+      "estimated_tokens": 144,
+      "best_matching_vector": {
+        "id": 38572,
+        "similarity": 0.283,
+        "source": null,
+        "text_excerpt": "Book a second opinion\n\nFor a Personalized, Convenient and Flexible second-opinion you can book a 30min consultation call with Dr. Malpani, which costs you 3000 rupees...."
+      }
+    },
+    {
+      "turn": 10,
+      "message_length": 224,
+      "estimated_tokens": 56,
+      "best_matching_vector": {
+        "id": 35674,
+        "similarity": 0.679,
+        "source": "https://www.drmalpani.com/",
+        "text_excerpt": "What is address of Dr Malpani clinic?\nAddress: Malpani Infertility Clinic. 505, Jamuna Sagar, near Colaba Bus Depot, Shahid Bhagat Singh Road, Colaba, Mumbai 400 005..."
+      }
+    },
+    {
+      "turn": 12,
+      "message_length": 507,
+      "estimated_tokens": 126,
+      "best_matching_vector": {
+        "id": 31256,
+        "similarity": 0.271,
+        "source": null,
+        "text_excerpt": "How can I book a Zoom consultation with Dr Malpani\nA Zoom consultation lasts for 30 min and costs Rs 3000.\nYou can book this online. Read more at https://www.drmalpani.com/amp/contact-us..."
+      }
+    },
+    {
+      "turn": 14,
+      "message_length": 539,
+      "estimated_tokens": 134,
+      "best_matching_vector": {
+        "id": 38572,
+        "similarity": 0.238,
+        "source": null,
+        "text_excerpt": "Book a second opinion\n\nFor a Personalized, Convenient and Flexible second-opinion you can book a 30min consultation call with Dr. Malpani, which costs you 3000 rupees...."
+      }
+    },
+    {
+      "turn": 18,
+      "message_length": 543,
+      "estimated_tokens": 135,
+      "best_matching_vector": {
+        "id": 27080,
+        "similarity": 0.197,
+        "source": "https://www.drmalpani.com/knowledge-center/articles/a-free-simple-fun-effective-way-to-improve-your-fertility",
+        "text_excerpt": "This means that the poor couple ends up converting a pleasurable bedroom activity into a clinical activity - and to add insult to injury, they have to pay for this !...."
+      }
+    }
+  ]
+}
